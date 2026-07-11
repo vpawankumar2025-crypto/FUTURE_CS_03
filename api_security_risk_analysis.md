@@ -1,7 +1,7 @@
 # API Security Risk Analysis Report
 
-**Prepared by:** [Your Name] — Cyber Security Intern, Future Interns
-**Date:** [Insert Date]
+**Prepared by:** Pawan Kumar V — Cyber Security Intern, Future Interns
+**Date:** 08/07/2026
 **Target:** `https://reqres.in` (public test/demo API)
 **Scope:** Non-destructive review of publicly documented endpoints only.
 
