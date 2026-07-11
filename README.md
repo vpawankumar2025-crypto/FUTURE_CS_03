@@ -2,7 +2,7 @@
 
 **Internship:** Future Interns — Cyber Security Track
 **Task:** Task 3
-**Author:** [Your Name]
+**Author:** Pawan Kumar V
 **Target:** `https://reqres.in` — a free, public test/demo REST API intended for practice and testing purposes.
 
 ## Objective
